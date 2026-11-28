@@ -33,15 +33,3 @@ A modular C tool for Linux incident response and post-compromise triage. Flags S
 - **Systems & Infrastructure:** Linux, Windows Server, Docker, Nginx, identity and access management (Keycloak/OIDC), observability (Prometheus/Grafana)
 - **Programming:** C, Python, Bash
 
-## Certifications & Achievements
-
-- ISC2 Certified in Cybersecurity (CC) — Provisionally Passed
-- Winner and Best Red Team, Craccon Cyber War CTF 2026
-- Semi-Finalist (Rank 13), Cyber Kushti Hackathon
-- Top 5% on TryHackMe
-
-## Contact
-
-- Email: aaryankhairnar.amk@gmail.com
-- LinkedIn: [linkedin.com/in/aaryankhairnar](https://linkedin.com/in/aaryankhairnar)
-- GitHub: [github.com/Aaryan-khairnar](https://github.com/Aaryan-khairnar)
