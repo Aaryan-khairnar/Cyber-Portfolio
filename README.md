@@ -1,6 +1,7 @@
 # Cyber-Portfolio
 
 A consolidated index of my cybersecurity labs and write-ups: offensive security (Active Directory, exploit development, network pentesting), defensive security (SOC monitoring with the Elastic Stack), and infrastructure/identity projects (SSO, monitored deployments). My flagship project, **PRIONYX**, has its own repository and is linked below.
+
 ---
 
 ## Flagship Project
