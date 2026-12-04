@@ -18,11 +18,13 @@ A modular C tool for Linux incident response and post-compromise triage. Flags S
 |---|---|---|
 | [**soc-lab-setup**](https://github.com/Aaryan-khairnar/soc-lab-setup) | SOC monitoring lab: Elasticsearch, Kibana, and Elastic Agent (via Fleet) deployed against a Sysmon-instrumented Windows 11 VM, with System, Windows, and Elastic Defend integrations configured for alerting. | Elastic Stack, Docker, Sysmon |
 | [**AD-lab-setup**](https://github.com/Aaryan-khairnar/AD-lab-setup) | Windows Server 2019 Active Directory lab (`evilcorp.lab`) with a Domain Controller and two domain-joined Windows 10 clients. Users and service accounts are split across Dev, HR, Finance, Marketing, IT, and Services OUs, with Group Policy Objects (e.g., Control Panel restriction) authored and verified. | Windows Server 2019, Active Directory, GPO |
+| [**Jigsaw Ransomware Analysis**](https://github.com/Aaryan-khairnar/Jigsaw_ransomware_investigation) | Digital Forensic Investigation and malware analysis of Jigsaw Ransomware | Windows forensics & Windows Malware Analysis |
 | [**vulnserver_buffer_overflow**](https://github.com/Aaryan-khairnar/vulnserver_buffer_overflow) | Stack-based buffer overflow exploit development against Vulnserver's TRUN command: fuzzing, bad-character analysis, locating a JMP ESP return address with mona.py, and building a working exploit to control EIP. | Python, Immunity Debugger, mona.py |
 | [**metasploitable-pentest**](https://github.com/Aaryan-khairnar/metasploitable-pentest) | Penetration testing notes and exploitation write-ups against Metasploitable 2 and Metasploitable 3: reconnaissance, enumeration, exploitation, privilege escalation, and post-exploitation. | Metasploit, Nmap |
 | [**keycloak-sso**](https://github.com/Aaryan-khairnar/keycloak-sso) | End-to-end Single Sign-On environment using Keycloak as Identity Provider (OpenID Connect) across three stacks — Drupal, Django, and a custom PHP app — deployed on a production-style setup (reverse proxy, SSL, MariaDB). | Keycloak, Drupal, Django, PHP, MariaDB |
 | [**blog-deploy**](https://github.com/Aaryan-khairnar/blog-deploy) | Self-hosted blog served via Nginx and exposed through a Cloudflare Tunnel, with a separated public/private endpoint design and a Prometheus + Grafana observability stack monitoring service health. | Nginx, Cloudflare Tunnel, Prometheus, Grafana |
 | [**cheatsheets**](https://github.com/Aaryan-khairnar/cheatsheets) | Personal penetration-testing cheatsheets, covering commonly used enumeration and exploitation commands. | Markdown |
+
 
 ---
 
